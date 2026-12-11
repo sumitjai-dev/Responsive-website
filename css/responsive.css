@@ -1,0 +1,270 @@
+@media only screen and (max-width:590px){
+   .head-bar>ul{
+      display: flex;
+      position: absolute;
+      top: 100%;
+      left: -100%;
+      flex-direction: column;
+      width: 90%;
+      padding: 0px 5% 24px 5%;
+      gap: 0px;
+      align-items: normal;
+      background-color: white;
+   }
+   .head-bar>ul>li{
+     font-weight: 500;
+     border-bottom: 2px solid rgb(220, 223, 230);
+   }
+   .nor{
+      padding: 14px 0px;
+   }
+   .down{
+      padding: 12px 0px;
+      text-align: center;
+      border-radius: 30px 30px 30px 30px;
+      margin-top: 20px;
+   }
+   .head-down{
+       display: block;
+   }
+   .checkbtn{
+    display: block;
+   }
+   .head-bar:has(#check:checked) ul { left: 0; }
+   .head-bar:has(#check:checked) .checkbtn i::before {
+    content: "\f00d";
+   }
+   .bg-secondary{
+      flex-direction: column;
+      padding: 24px 24px;
+   }
+   .bg-content{
+      width: 100%;
+   }
+   .main-head{
+      width: 100%;
+   }
+   .main-head h1{
+      padding-top: 28px;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 45px;
+   }
+   .main-head p{
+      font-size: 16px;
+      line-height: 22px;
+   }
+   .bg-img{
+      width: 100%;
+   }
+   .bg-second h1{
+      font-weight: 700;
+      font-size: 30px;
+      line-height: 30px;
+   }
+   .bg-second ul{
+      padding-top: 15px;
+      grid-template-columns: repeat(1,1fr);
+   }
+   .bg-third{
+      padding: 56px 20px;
+   }
+   .bg-third ul{
+      grid-template-columns: repeat(1,1fr);
+      gap: 2.5rem;
+   }
+   .bg-fourth{
+      padding: 56px 20px;
+      gap: 2.5rem;
+      flex-direction: column;
+      align-items: center;
+   }
+   .bg-fourth img{
+      width: 100%;
+   }
+   .bg-fourt-content{
+      width: 100%;
+   }
+   .bg-fifth{
+      padding: 32px 20px 64px 20px;
+   }
+   .bg-fifth h1{
+      font-size: 30px;
+      line-height: 36px;
+   }
+   .bg-fifth ul{
+      margin-top: 40px;
+      grid-template-columns: repeat(1,1fr);
+      gap: 0.625rem;
+   }
+   .fot-main{
+      padding: 18px 15px 24px 15px;
+   }
+   .fot-main>ul{
+      margin: 0px;
+      padding-left: 0px;
+      flex-direction: column;
+      align-items: center;
+   }
+   .fot-links1{
+      width: 100%;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+   }
+   .fot-links2{
+      margin-left: 0px;
+      padding: 0px 16px;
+      width: 100%;
+   }
+   .fot-links2 div>span{
+      font-size: 12px;
+      line-height: 26px;
+   }
+   .fot-links3 div{
+      margin-top: 12px;
+  }
+  .fot-last{
+     margin-top: 20px;
+  }
+  .fot-last p{
+     padding-top: 24px;
+  }
+}
+@media only screen and (min-width:591px) and (max-width:800px) {
+    .head-bar ul{
+      display: flex;
+      position: absolute;
+      top: 100%;
+      left: -100%;
+      flex-direction: column;
+      width: 90%;
+      padding: 0px 5% 24px 5%;
+      gap: 0px;
+      align-items: normal;
+      background-color: white;
+   }
+   .head-bar ul li{
+     font-weight: 500;
+     border-bottom: 2px solid rgb(220, 223, 230);
+   }
+   .nor{
+      padding: 14px 0px;
+   }
+   .down{
+      padding: 12px 0px;
+      text-align: center;
+      border-radius: 30px 30px 30px 30px;
+      margin-top: 20px;
+   }
+   .head-down{
+      display: block;
+   }
+   .checkbtn{
+      display: block;
+   }
+   .head-bar:has(#check:checked) ul { left: 0; }
+   .head-bar:has(#check:checked) .checkbtn i::before {
+       content: "\f00d";
+   }
+   .bg-secondary{
+      flex-direction: column;
+      padding: 24px 24px;
+   }
+   .bg-content{
+      width: 100%;
+   }
+   .main-head{
+      width: 100%;
+   }
+   .main-head h1{
+      padding-top: 28px;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 45px;
+   }
+   .main-head p{
+      font-size: 16px;
+      line-height: 22px;
+   }
+   .bg-img{
+      width: 100%;
+   }
+   .bg-second h1{
+      font-weight: 700;
+      font-size: 30px;
+      line-height: 30px;
+   }
+   .bg-second ul{
+      padding-top: 15px;
+      grid-template-columns: repeat(2,1fr);
+   }
+      .bg-third{
+      padding: 56px 20px;
+   }
+   .bg-third ul{
+      grid-template-columns: repeat(1,1fr);
+      gap: 2.5rem;
+   }
+   .bg-fourth{
+      padding: 56px 20px;
+      gap: 2.5rem;
+      flex-direction: column;
+      align-items: center;
+   }
+   .bg-fourth img{
+      width: 100%;
+   }
+   .bg-fourt-content{
+      width: 100%;
+   }
+   .bg-fifth{
+      padding: 32px 20px 64px 20px;
+   }
+   .bg-fifth h1{
+      font-size: 30px;
+      line-height: 36px;
+   }
+   .bg-fifth ul{
+      margin-top: 40px;
+      grid-template-columns: repeat(1,1fr);
+      gap: 0.625rem;
+   }
+      .fot-main{
+      padding: 18px 15px 24px 15px;
+   }
+   .fot-main ul{
+      margin: 0px;
+      padding-left: 0px;
+      flex-direction: column;
+      align-items: center;
+   }
+   .fot-links1{
+      width: 100%;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+   }
+   .fot-links2{
+      margin-left: 0px;
+      padding: 0px 16px;
+      width: 100%;
+   }
+   .fot-links2 div>span{
+      font-size: 12px;
+      line-height: 26px;
+   }
+   .fot-links3 div{
+      margin-top: 12px;
+  }
+   .fot-last{
+     margin-top: 20px;
+   }
+  .fot-last p{
+     padding-top: 24px;
+   }
+}
+@media only screen and (min-width:801px) and (max-width:1024px) {
+    .head-bar ul{
+        gap: 15px;
+    }
+     
+}
